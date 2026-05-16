@@ -1,1 +1,1 @@
-# Jenkins2
+Jenkins Slack Notification configuration file.
